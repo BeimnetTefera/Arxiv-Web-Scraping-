@@ -1,0 +1,1 @@
+# Script to wait until DB is ready

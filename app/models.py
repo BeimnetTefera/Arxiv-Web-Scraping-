@@ -1,0 +1,1 @@
+# Defines DB table schema
